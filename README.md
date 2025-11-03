@@ -5,7 +5,12 @@
 
 
 # 💫 About Me:
-🔭 I’m currently working on Data Structures<br>👯 I’m looking to collaborate on a project, especially related to full-stack development or algorithms<br>🤝 I’m looking for help with advanced algorithms or optimizing my current projects<br>🌱 I’m currently learning Kubernetes and containerization for scaling applications<br>💬 Ask me about full-stack development with Node.js, React.js, or efficient coding practices in C++<br>⚡ Fun fact: I love solving coding challenges and exploring new tech!<br>
+🔭 I’m currently working on improving my Data Structures and Algorithms skills<br>
+👯 I’m looking to collaborate on Java and Spring Boot projects, especially those involving AI integration<br>
+🤝 I’m looking for help with optimizing backend performance and building intelligent systems<br>
+🌱 I’m currently learning more about Spring AI and scalable backend design patterns<br>
+💬 Ask me about Java, Spring Boot, REST APIs, Spring AI, or backend architecture<br>
+⚡ Fun fact: I love building automation tools and experimenting with AI in real-world applications<br>
 
 
 ## 🌐 Socials:
