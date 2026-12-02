@@ -207,22 +207,17 @@ A Spring Boot-based multimodal AI application combining conversational intellige
 | FinTech | Algorithmic trading, financial analytics, strategy automation |
 | Software Quality | API validation, backend testing, reliable software systems |
 
----
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lakshaykathuria&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshaykathuria&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
 
 <img width="75%" src="https://streak-stats.demolab.com?user=lakshaykathuria&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lakshaykathuria&theme=github-dark&hide_border=true&area=true" alt="GitHub Contribution Activity" />
-
-</div>
 
 ---
+
 
 ## 🎓 Education
 
@@ -256,7 +251,6 @@ I'm open to software engineering opportunities, backend development roles, and c
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=lakshaykathuria&color=0d9488&style=flat-square&label=PROFILE+VIEWS)
 
 **Building reliable backends. Integrating intelligence. Automating workflows.**
 
