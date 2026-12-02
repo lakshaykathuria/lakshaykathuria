@@ -1,55 +1,94 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header&text=Lakshay%20Kathuria&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%" alt="Banner" />
 
-<img src="https://user-images.githubusercontent.com/74038190/241765440-80728820-e06b-4f96-9c9e-9df46f0cc0a5.gif" alt="MasterHead" height="400" width="100%">
-<h2> Welcome to my Github Profile !!</h2>
+### Java / Python Backend Developer · AI-Integrated Systems · Real-Time Data Pipelines
 
+MCA graduate who builds **real-time, data-driven backend systems**: an AI-driven automated trading platform, a market-data streaming engine, and a multimodal AI assistant. I work with **Spring Boot, Flask, WebSockets, Kafka, Celery, and PostgreSQL**, and integrate LLM APIs (OpenAI, Gemini) into production-style workflows.
 
+🟢 **Open to backend / software engineering roles, and to collaborating on Spring Boot + AI projects.**
 
-# 💫 About Me:
-🔭 I’m currently working on improving my Data Structures and Algorithms skills<br>
-👯 I’m looking to collaborate on Java and Spring Boot projects, especially those involving AI integration<br>
-🤝 I’m looking for help with optimizing backend performance and building intelligent systems<br>
-🌱 I’m currently learning more about Spring AI and scalable backend design patterns<br>
-💬 Ask me about Java, Spring Boot, REST APIs, Spring AI, or backend architecture<br>
-⚡ Fun fact: I love building automation tools and experimenting with AI in real-world applications<br>
+---
 
+## 👋 About Me
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/lakshay_kathuria_/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kathuria-lakshay/) 
+- 🔭 **Building:** AI-powered trading and research systems with event-driven backends
+- 🌱 **Learning:** Spring AI, scalable backend design patterns, Apache Kafka, Data Structures & Algorithms
+- 🧪 **Experience:** Software Validation Engineer Intern (API and backend testing on a live product)
+- 🤝 **Looking for:** help optimizing backend performance and designing intelligent systems
+- 💬 **Ask me about:** Java, Spring Boot, REST APIs, Spring AI, WebSockets, backend architecture
+- ⚡ **Fun fact:** I love building automation tools and testing AI in real-world applications
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) 
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) 
-![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) 
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) 
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) 
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) 
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**AlphaMind**](https://github.com/lakshaykathuria/AlphaMind) | AI research and automated trading platform. A five-stage AI pipeline runs technical, fundamental, news, and sentiment analysis in parallel, then reviews trade proposals for risk before recommending. Supports paper trading and live order execution via Zerodha. | Python, Flask, OpenAI, Gemini, Celery, Redis, PostgreSQL, Kite Connect |
+| [**TradeIntel AI**](https://github.com/lakshaykathuria/tradeintel_ai) | Algorithmic trading platform that streams market data over broker WebSocket feeds and generates signals (RSI, MACD, moving-average crossovers), with a backtesting module for historical strategy evaluation. | Java, Spring Boot, Kafka, PostgreSQL, WebSockets |
+| [**AI Assistant**](https://github.com/lakshaykathuria/AI_Assistant) | Multimodal assistant with conversational responses (Gemini) and image generation (Stability AI), real-time WebSocket chat, and conversation memory. | Java, Spring Boot, Spring AI, Vertex AI, Stability AI |
+
+---
+
+## 💼 Experience
+
+**Software Validation Engineer Intern** · Qyupe Software Pvt. Ltd. (eazyPetition) · *Apr 2026 – Nov 2026*
+- Designed and executed test cases for APIs and backend features to confirm responses, data handling, and behavior matched requirements.
+- Validated production features end to end across real user scenarios and traced backend workflows to flag inconsistencies.
+
+**Software Engineering Job Simulation** · JPMorgan Chase & Co. (Forage) · *Jan – Feb 2025*
+- Built REST APIs with Java and Spring Boot, worked with relational data, and explored event-driven messaging with Kafka.
+
+---
+
+## 💻 Tech Stack
+
+**Languages**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+**Backend**
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![REST](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+
+**Data & Messaging**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+**AI Integration**
+![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Vertex AI](https://img.shields.io/badge/Vertex_AI_(Gemini)-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Stability AI](https://img.shields.io/badge/Stability_AI-8A2BE2?style=for-the-badge)
+
+**Testing & Tools**
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=lakshaykathuria&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=lakshaykathuria&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=lakshaykathuria&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=lakshaykathuria&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+---
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
+## 🎓 Education & Certifications
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=lakshaykathuria&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- **MCA**, Ganga Institute of Technology and Management (2024 – 2026)
+- **BCA**, Ganga Institute of Technology and Management (2021 – 2024)
+- Software Engineering Virtual Internship, HackerRank (JPMorgan Chase & Co. Forage)
+- 4-Star Java Badge, HackerRank · Java Programming, GeeksforGeeks · Programming in Python, Merient Infotech
+- 🥇 1st Place, College Technical Event (JARVIS Project)
 
+---
 
-⭐ From [Lakshay Kathuria](https://github.com/lakshaykathuria)
+## 📫 Let's Connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-lakshaykathuria.in-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lakshaykathuria.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lakshay_Kathuria-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kathuria-lakshay/)
+[![Email](https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lakshayakathuria2003@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="Footer" />
